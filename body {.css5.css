@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #0f0f0f;
+    color: #f5f5f5;
+}
+
+a { text-decoration: none; color: inherit; }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background-color: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo { font-family: 'Playfair Display', serif; font-size: 32px; font-weight: 700; letter-spacing: 2px; color: gold; }
+
+nav a { margin-left: 25px; font-weight: 500; transition: color 0.3s; color: #f5f5f5; }
+nav a:hover { color: orange; }
+
+.cart img { width: 40px; }
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://via.placeholder.com/1400x700.png?text=Luxury+Hip+Hop') no-repeat center center/cover;
+}
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 60px; margin-bottom: 20px; color: gold; }
+.hero p { font-size: 22px; margin-bottom: 35px; }
+.btn {
+    background: linear-gradient(45deg, gold, orange);
+    padding: 18px 40px;
+    border: none;
+    color: #0f0f0f;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+.btn:hover { background: linear-gradient(45deg, orange, gold); transform: scale(1.05); }
+
+.shop { padding: 60px 20px; text-align: center; }
+.shop h2 { font-family: 'Playfair Display', serif; font-size: 36px; margin-bottom: 40px; color: gold; }
+.products { display: flex; justify-content: center; flex-wrap: wrap; gap: 40px; }
+
+.product-card {
+    position: relative;
+    background-color: #1b1b1b;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3
+
+
+
+
+
